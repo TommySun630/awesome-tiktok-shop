@@ -123,6 +123,7 @@ TikTok Shop 的 GMV 很大一块来自达人带货内容，官方升级推出的
 - [4PX 递四方](https://www.4px.com/) — 仓储实力强，**50+ 自营海外仓**、国际专线与仓配一体，早期即对接 TikTok 认证仓，适合高销量多平台卖家。
 - [YunExpress 云途物流](https://www.yunexpress.com/) — 跨境 B2C 专线老牌标杆，服装类实重计费有优势，TikTok 白名单物流商。
 - [Goodcang 谷仓海外仓](https://www.goodcang.com/) — 美/英/德/法等多站点海外仓，与 TikTok 系统对接、自动回传物流轨迹，支持本地**一件代发**（与云途同集团）。
+- [TTCalc](https://ttcalc.shop/) — 免费免登录的 TikTok Shop 美区 2026 费用与利润计算器，覆盖平台佣金、24 档 FBT 履约/仓储费、退货损益与保本 ROAS 测算，适合测品定价和 FBT 成本核算。
 
 > 策略：核心爆款走 **FBT** 或强对接海外仓（拿「3 日达」标签与 SKPP 流量加权）；长尾 SKU 批量头程清关后放海外仓本地一件代发。别再拿个人直邮小包硬扛美国关税和时效考核。
 
