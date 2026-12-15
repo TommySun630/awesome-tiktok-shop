@@ -79,6 +79,7 @@
 - [EchoTik](https://echotik.live/) — 商品库 + 达人筛选 + 直播监控 + 浏览器插件，**达人数据较全**，自带定价计算器，经常发免费的站点季报/半年报。
 - [Tabcut 特看](https://www.tabcut.com/) — TikTok Shop 爆品、达人与门店监测平台，也是 Momentum Works 多份美区/全球半年报的数据合作方，适合跟 Kalodata/FastMoss 交叉核验。
 - [Shoplus](https://www.shoplus.net/) — 趋势追踪、机会品发现、竞品洞察、红人营销，界面简洁，**适合个人卖家和中小团队**。
+- [TikTok Shop Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/tiktok-shop-research-mcp) — 开源 MCP 服务，在 Claude / Cursor 等 AI 助手里按市场搜索 TikTok Shop 商品、查看详情与买家评论，整理附来源的选品对比；数据调用按次付费（需 OpenAny Key），不提供销量 / GMV 估算。
 
 > 选型一句话：精准看达人选 EchoTik，看视频内容选 FastMoss，要直播 + 多站点选 Kalodata，做市场验证顺手对照 Tabcut，预算紧要简单选 Shoplus。先免费试用，按你的站点（US/UK/东南亚/欧盟/拉美/日本）挑。
 
