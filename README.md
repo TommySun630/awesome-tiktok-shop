@@ -79,6 +79,7 @@
 - [EchoTik](https://echotik.live/) — 商品库 + 达人筛选 + 直播监控 + 浏览器插件，**达人数据较全**，自带定价计算器，经常发免费的站点季报/半年报。
 - [Tabcut 特看](https://www.tabcut.com/) — TikTok Shop 爆品、达人与门店监测平台，也是 Momentum Works 多份美区/全球半年报的数据合作方，适合跟 Kalodata/FastMoss 交叉核验。
 - [Shoplus](https://www.shoplus.net/) — 趋势追踪、机会品发现、竞品洞察、红人营销，界面简洁，**适合个人卖家和中小团队**。
+- [TikTok Shop Fee Calculator（美区费用计算器）](https://tiktok-shop-fee-calculator.pages.dev/) — 免费免注册：按美区 6% referral fee（细珠宝/二手 5%，含买家付运费）算平台费、达人佣金、到账、利润与盈亏平衡，定价前先算清一单留多少。披露：作者自荐，我维护这个工具。
 
 > 选型一句话：精准看达人选 EchoTik，看视频内容选 FastMoss，要直播 + 多站点选 Kalodata，做市场验证顺手对照 Tabcut，预算紧要简单选 Shoplus。先免费试用，按你的站点（US/UK/东南亚/欧盟/拉美/日本）挑。
 
