@@ -135,6 +135,7 @@ TikTok Shop 的 GMV 很大一块来自达人带货内容，官方升级推出的
 - [TikTok Ads Manager 广告后台](https://ads.tiktok.com/) — 投放主入口，关联店铺后建 campaign。
 - [GMV Max 官方文档](https://ads.tiktok.com/help/article/about-product-gmv-max) — **AI 自动化广告**，自动调用全部授权创意、协同优化付费 + 自然 + 联盟流量，你只设预算和目标 ROI。文档加 `?lang=zh` 切中文。
 - [Pipiads 广告情报库](https://www.pipiads.com/) — **全球大型 TikTok 广告素材库之一**，看竞品创意/落地页/赢家产品，投放前先侦察，避免盲目烧钱测试。有免费试用，中文版 [/zh](https://www.pipiads.com/zh)。
+- [AlphaDrama](https://www.getalphadrama.com/ai-commerce-video-studio) — **AI 商品图转带货短视频工坊**：上传 3–6 张实拍商品图生成 80+ 模板的 9:16/16:9/1:1 广告成片（最高 2K），自带包装文字核验防改字，出片前显示精确报价、技术失败 100% 自动退积分；提供免费试用额度与 $9.90 永不过期加油包。
 
 > 标准工作流：Pipiads 侦察竞品赢家广告 → Creative Center 拆创意结构 → Seller Center 建 Product / LIVE GMV Max，用足量优质达人素材喂给 AI 跑。
 
