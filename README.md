@@ -107,6 +107,7 @@ TikTok Shop 的 GMV 很大一块来自达人带货内容，官方升级推出的
 - [Exolyt](https://exolyt.com/) — 账号/视频 360° 分析、Hashtag 深度、社会聆听、情感分析、多 KOL campaign 对比，**适合评估带货达人效果**。
 - [TKMetrics](https://tkmetrics.com/) — 基于 TikTok 公开数据查询任意达人的粉丝、互动率、话题趋势与收入估算，并说明每项指标的计算口径，有免费查询额度，适合联系达人前做初筛。
 - [Google Trends](https://trends.google.com/) — 免费的宏观需求验证，**和 TikTok 站内趋势交叉验证**，判断一个品的需求是不是有持续力。
+- [ShopProfitLab](https://shopprofitlab.com/) — 免费免登录的 TikTok Shop 利润与费率计算器，支持美区/英区/欧盟/东南亚佣金、FBT 物流、20% VAT 提取、退货手续费与保本 ROAS 测算，适合选品定价前核算单均利润。
 
 > 注：此前清单收录的 `Pentos`（`pentos.co`）已于 2026 年 9 月下线停运，本次更新已移除。
 >
