@@ -231,6 +231,9 @@ TikTok Shop 的 GMV 很大一块来自达人带货内容，官方升级推出的
 - [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) — 查爆款广告、创意素材和视频结构，适合做素材拆解。
 - [TikTok Shop Seller Center](https://seller.tiktokglobalshop.com/) — 官方卖家后台入口；不同站点政策和功能以后台当前区域为准。
 - [Google 电商站最佳实践](https://developers.google.com/search/docs/specialty/ecommerce) — 做独立站承接 TikTok 流量时，用来校对商品页和站点结构。
+- [n8n TikTok Shop 开源自动化模板库](https://github.com/JanineZheng/n8n-tiktok-shop-workflows) — MIT 开源 7 套可导入 n8n 工作流（视频批量排期、1–15 图带货图文、多门店 POI、评论自动回复、Spark Ads 授权码）。
+- [TikTok Shop 巴西 2027 费率与 SFP 计算脚本](https://github.com/JanineZheng/tiktok-shop-brazil-fee-calculator) — 零依赖开源 TypeScript 模块，覆盖巴西 ＜R$50（10%+R$4）与 ≥R$50（6%+R$6）阶梯及 SFP R$50 封顶。
+- [灵途 AI 免费跨境工具集](https://ailingtu.com/free-tools) — 免登录浏览器本地运行：在线语音/视频转文字（75 语言）、美区 2027 带货图文规划器、巴西利润/SFP 计算器与跨时区排期表。
 
 ### 可复制模板
 
